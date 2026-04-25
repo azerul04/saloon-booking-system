@@ -1,0 +1,11 @@
+# Ignore NetBeans metadata and private settings
+nbproject/private/
+build/
+dist/
+
+# Ignore compiled class files
+*.class
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
